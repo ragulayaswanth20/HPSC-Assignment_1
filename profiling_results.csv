@@ -1,0 +1,6 @@
+Function,Time_s,Percent
+compute_particle_contacts,7.46224,99.5409
+compute_wall_contacts,0.0014726,0.0196434
+integrate_particles,0.0004071,0.00543042
+write_output,0.0325403,0.434064
+Total Simulation Time,7.49666,100.0
